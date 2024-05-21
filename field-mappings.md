@@ -6,7 +6,7 @@ Each field in Airtable is linked to a column in the XLSX files and an attribute 
 
 There are two exceptions to the above notation. The first is when the Airtable field is anything besides "text" - for those, an extra bit of JSON is inserted to provide the name and field type, like so:
 
-`{"ObjectClass_or_Table": {"attribute_name": {"xlsx": "column letter in Excel", "atbl": {"name": "field name in Airtable", "type": "field type"}}}}`
+`{"ObjectClass_or_Table": {"attribute_name": {"xlsx": "column letter in Excel", "atbl": {"name": "field name in Airtable", "type": "fieldType"}}}}`
 
 Field types use camelCase, per [the pyAirtable documentation](https://airtable.com/developers/web/api/field-model).
 
