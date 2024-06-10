@@ -18,7 +18,7 @@ This project has been separated from your machine's main Python environment, whe
 
 ## Initialize the Virtual Environment
 
-Please check that you have initialized the virtual environment by checking for a `venv` folder int he top level directory of this repo. For more info, see the installation guide.
+Please check that you have initialized the virtual environment by checking for a `venv` folder in the top level directory of this repo. For more info, see the [installation guide](https://github.com/brnco/avmpi_scripts/blob/dev/README.md#installation).
 
 ## Start the Virtual Environment
 
