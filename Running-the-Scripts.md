@@ -2,7 +2,7 @@ This page gives an overview about running the scripts, generally.
 
 # Installation
 
-If you haven't already, please review the Installation section of the [README](https://github.com/brnco/avmpi_scripts/blob/dev/README.md#installation) to ensure you have the various python libraires installed.
+If you haven't already, please review the [Installation section of the README](https://github.com/brnco/avmpi_scripts/blob/dev/README.md#installation) to ensure you have the various python libraires installed.
 
 # Navigate to Scripts Directory
 
