@@ -38,6 +38,8 @@ To get the overview of options for any script, use the `-h` or `--help` flag, e.
 
 Each script contains a logger which can give more or less information to the terminal screen.
 
+If you use both `-q` and `-v` together, verbose mode will win
+
 ### Quiet Mode
 
 To print less info, only warnings and errors, use `-q` or `--quiet`
@@ -46,10 +48,8 @@ To print less info, only warnings and errors, use `-q` or `--quiet`
 
 To print more info, like, so much more info, use `-v` or `--verbose`
 
-### Note
-
-If you use both `-q` and `-v` together, verbose mode will win
-
 ## Input
 
 to define the input file(s) for a particular script, use `-i` or `--input`
+
+Note that for input paths with spaces, you'll need to either escape them (with `\`) or enclose the file path in single or double quotes. My recommended method is drag-and-drop the file from your file browser into the terminal and let it figure it out.
