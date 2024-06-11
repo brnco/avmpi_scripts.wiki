@@ -26,7 +26,7 @@ from the top-level directory of this repo, on Mac:
 
 `source venv/bin/activate`
 
-from the scripts subdirectory, on Mac
+or, from the scripts subdirectory, on Mac
 
 `source ../venv/bin/activate`
 
