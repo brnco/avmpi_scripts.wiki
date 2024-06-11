@@ -22,7 +22,13 @@ Please check that you have initialized the virtual environment by checking for a
 
 ## Start the Virtual Environment
 
-`source venv/bin/activate` on Mac
+from the top-level directory of this repo, on Mac:
+
+`source venv/bin/activate`
+
+from the scripts subdirectory, on Mac
+
+`source ../venv/bin/activate`
 
 # Invoking the Scripts
 
