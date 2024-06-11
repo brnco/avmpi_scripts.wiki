@@ -27,3 +27,7 @@ This error occurs because a cell value is mapped to linked field and that field 
 ## RuntimeError - Specified Row Is Empty or Does Not Exist
 
 If you use the `--row` option but the row doesn't have any values, or it's out of range of the sheet, this is the error you'll get
+
+## Insufficient Permissions to create select option
+
+If you try to upload a record with a value in a single or multi-select field, and that value isn't in the list of approved values (e.g. 'A/D instead of 'A-D Transfer') - this is the error you'll get
