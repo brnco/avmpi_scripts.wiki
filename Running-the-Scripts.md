@@ -32,13 +32,13 @@ or, from the scripts subdirectory, on Mac
 
 # Invoking the Scripts
 
-To actually run these, we need to precede the script name with `python`. This is just how I do things at the moment, but it also guarantees that the correct version of Python (from your `venv`) is what executes the script. And it means you don't have to set each script as executable in the file registry.
+To actually run these, we need to precede the script name with `python3`. This is just how I do things at the moment, but it also guarantees that the correct version of Python (from your `venv`) is what executes the script. And it means you don't have to set each script as executable in the file registry.
 
 # Global options for scripts
 
 ## Help
 
-To get the overview of options for any script, use the `-h` or `--help` flag, e.g. `python excel2airtable.py -h`
+To get the overview of options for any script, use the `-h` or `--help` flag, e.g. `python3 excel2airtable.py -h`
 
 ## Logging
 
