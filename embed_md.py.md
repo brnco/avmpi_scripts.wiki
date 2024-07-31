@@ -4,7 +4,7 @@ This script is used to embed descriptive metadata from Airtable into WAVE (.wav)
 
 To embed metadata from Airtable for a single WAVE file, use
 
-`python embed_md.py -dadir /path/to/files -daid example_01.wav`
+`python3 embed_md.py -dadir /path/to/files -daid example_01.wav`
 
 To embed metadata from Airtable for a set of WAVEs in a folder, use
 
