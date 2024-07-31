@@ -6,6 +6,6 @@ To embed metadata from Airtable for a single WAVE file, use
 
 `python embed_md.py -dadir /path/to/files -daid example_01.wav`
 
-To embed metadata from Airtbale for a single WAVE file, without validation of the completeness of the metadata, use
+To embed metadata from Airtable for a set of WAVEs in a folder, use
 
-`python embed_md.py --no-validation -dadir /path/to/files -daid example_02.wav`
+`./embed_md.sh /path/to/folder`
