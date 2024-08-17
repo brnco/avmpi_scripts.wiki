@@ -14,7 +14,7 @@ You don't have to specify a policy, if you leave out the `-p` option, the script
 
 # Script operation
 
-Before running the script, open `validate_media.json` in your favorite text editor and fill in the paths of the XML policy files for the different file extensions. At this time, only 1 policy can be applied to each extension.
+Before running the script for the first time, open `validate_media.json` in your favorite text editor and fill in the paths of the XML policy files for the different file extensions. At this time, only 1 policy can be applied to each extension.
 
 You will see printouts in the terminal for the results of each validation attempt. If you're validating more than one file, the script will run the validation on every file before asking about any individual conformance failure.
 
