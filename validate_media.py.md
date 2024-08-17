@@ -10,6 +10,8 @@ To validate every file in a folder, use
 
 `python3 validate_media.py -p /path/to/schema.xml -dadir /path/to/folder`
 
+You don't have to specify a policy, if you leave out the -p option, the script will auto-detect which policy to use based on the configuration found in validate_media_config.json
+
 # Script operation
 
 You will see printouts in the terminal for the results of each validation attempt. If you're validating more than one file, the script will run the validation on every file before asking about any individual conformance failure.
