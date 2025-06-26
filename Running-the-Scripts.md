@@ -1,5 +1,27 @@
 This page gives an overview about running the scripts, generally.
 
+# Getting Updates and Bug Fixes
+
+This code repository uses `branches` in Git to manage updates and bug fixes.
+
+# Changing between branches
+
+Use `git checkout <branch_name>` to switch between branches
+
+You can also use `git branch` to list the available branches
+
+## main
+
+The `main` branch is guaranteed to work. It's the most stable version of the code, when in doubt, use `git checkout main` and try running the scripts
+
+## dev
+
+The `dev` branch has the most recent changes and updates. It should work, but it's not as reliable as `main`.
+
+The `dev` branch is where changes and bug fixes are pushed, so if we've worked through a problem together and I've asked you to test it out, you'll need to switch to `dev` and pull the changes. To do so:
+
+`git checkout dev && git pull`
+
 # Installation
 
 If you haven't already, please review the [Installation section of the README](https://github.com/brnco/avmpi_scripts/blob/dev/README.md#installation) to ensure you have the various python libraires installed.
