@@ -4,17 +4,21 @@ This page gives an overview about running the scripts, generally.
 
 This code repository uses `branches` in Git to manage updates and bug fixes.
 
-# Changing between branches
+To get the latest changes and bug fixes, navigate to the scripts directory and copy + paste this into your terminal window:
+
+`git checkout dev && git pull`
+
+## Changing between branches
 
 Use `git checkout <branch_name>` to switch between branches
 
 You can also use `git branch` to list the available branches
 
-## main
+### main
 
 The `main` branch is guaranteed to work. It's the most stable version of the code, when in doubt, use `git checkout main` and try running the scripts
 
-## dev
+### dev
 
 The `dev` branch has the most recent changes and updates. It should work, but it's not as reliable as `main`.
 
