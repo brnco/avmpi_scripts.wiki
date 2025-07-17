@@ -4,19 +4,19 @@ This page details how to run `excel2airtable.py`
 
 To upload every row of every sheet, use
 
-`python excel2airtable.py -i /path/to/excel.xslx`
+`uv run excel2airtable.py -i /path/to/excel.xslx`
 
 To upload a single sheet, in this case Physical Assets, use
 
-`python excel2airtable.py -i /path/to/excel.xlsx --sheet "Physical Assets"`
+`uv run excel2airtable.py -i /path/to/excel.xlsx --sheet "Physical Assets"`
 
 To upload a single row of a single sheet, in this case row 8, use
 
-`python excel2airtable.py -i /path/to/excel.xlsx --sheet Assets-Unit-Provided-template --row 8`
+`uv run excel2airtable.py -i /path/to/excel.xlsx --sheet Assets-Unit-Provided-template --row 8`
 
 To run without validation of the required fields in the sheet, use
 
-`python excel2airtable.py -i /path/to/excel.py --sheet "Digital Assets" --no_validation`
+`uv run excel2airtable.py -i /path/to/excel.py --sheet "Digital Assets" --no_validation`
 
 # Errors
 
