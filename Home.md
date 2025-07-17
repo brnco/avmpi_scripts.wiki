@@ -4,8 +4,6 @@ Here, you'll find documentation for the project including installation and manua
 
 # Getting Started
 
-[Pre-Installation](https://github.com/brnco/avmpi_scripts/wiki/Pre%E2%80%90Install-Setup)
-
 [Installation](https://github.com/brnco/avmpi_scripts?tab=readme-ov-file#installation)
 
 [General Use](https://github.com/brnco/avmpi_scripts/wiki/Running-the-Scripts)
