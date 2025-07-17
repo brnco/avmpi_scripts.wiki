@@ -38,6 +38,8 @@ The top-level directory of this repo contains various administrative files neces
 
 If you followed the installation guide, you'll find this located at: `/home/your_username/code/avmpi_scripts/avmpi_scripts`
 
+So, to get to the scripts, open a terminal and type: `cd /home/your_username/code/avmpi_scripts/avmpi_scripts`
+
 # Invoking the Scripts
 
 We use uv to actually run the scripts, the general form is: `uv run script_name.py`
