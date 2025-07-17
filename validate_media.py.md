@@ -4,11 +4,11 @@ This page details how to run `validate_media.py`. This script checks supplied fi
 
 To validate a single file against a schema, use
 
-`python3 validate_media.py -p /path/to/schema.xml -dadir /path/to/folder -daid digital_asset_id.ext`
+`uv run validate_media.py -p /path/to/schema.xml -dadir /path/to/folder -daid digital_asset_id.ext`
 
 To validate every file in a folder, use
 
-`python3 validate_media.py -p /path/to/schema.xml -dadir /path/to/folder`
+`uv run validate_media.py -p /path/to/schema.xml -dadir /path/to/folder`
 
 You don't have to specify a policy, if you leave out the `-p` option, the script will auto-detect which policy to use based on the configuration found in `validate_media_config.json`
 
