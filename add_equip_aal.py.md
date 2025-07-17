@@ -4,11 +4,11 @@ This page details how to run `add_equi_aal.py.py`. This script allows users to s
 
 To add an equipment record to an Asset Action Log, for an A-D Transfer, run the script as below and follow the prompts
 
-`python3 add_equip_aal.py --auto_id [1234] --field digitization`
+`uv run add_equip_aal.py --auto_id [1234] --field digitization`
 
 To add an equipment record to an Asset Action Log, for a non-transfer asset action, run the script as below and follow the prompts
 
-`python3 add_equip_aal.py --auto_id [1234] --field asset_action`
+`uv run add_equip_aal.py --auto_id [1234] --field asset_action`
 
 The script will prompt you to "Please Enter the Barcode Below, or type 'exit' to close"
 
