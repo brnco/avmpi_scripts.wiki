@@ -2,6 +2,8 @@ This page gives an overview about running the scripts, generally.
 
 # Navigate to Scripts Directory
 
+tl;dr `cd /home/your_username/code/avmpi_scripts/avmpi_scripts`
+
 This page assumes you are running the scripts directly from their directory, rather than adding the project to your PATH environment variable.
 
 The top-level directory of this repo contains various administrative files necessary for modern Python code, it does not contain any actual scripts, those are located in the `avmpi_scripts` subdirectory.
