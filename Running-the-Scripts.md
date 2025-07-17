@@ -22,6 +22,26 @@ We use uv to actually run the scripts, the general form is: `uv run script_name.
 
 To get the overview of options for any script, use the `-h` or `--help` flag, e.g. `uv run excel2airtable.py -h`
 
+## Logging
+
+Each script contains a logger which can give more or less information to the terminal screen.
+
+If you use both `-q` and `-v` together, verbose mode will win
+
+### Quiet Mode
+
+To print less info, only warnings and errors, use `-q` or `--quiet`
+
+### Verbose Mode
+
+To print more info, like, so much more info, use `-v` or `--verbose`
+
+## Input
+
+to define the input file(s) for a particular script, use `-i` or `--input`
+
+Note that for input paths with spaces, you'll need to either escape them (with `\`) or enclose the file path in single or double quotes. My recommended method is drag-and-drop the file from your file browser into the terminal and let it figure it out.
+
 # Getting Updates and Bug Fixes
 
 This code repository uses `branches` in Git to manage updates and bug fixes.
@@ -51,25 +71,3 @@ The `dev` branch is where changes and bug fixes are pushed, so if we've worked t
 # Installation
 
 If you haven't already, please review the [Installation section of the README](https://github.com/brnco/avmpi_scripts/blob/dev/README.md#installation) to ensure you have the various python libraires installed.
-
-
-
-## Logging
-
-Each script contains a logger which can give more or less information to the terminal screen.
-
-If you use both `-q` and `-v` together, verbose mode will win
-
-### Quiet Mode
-
-To print less info, only warnings and errors, use `-q` or `--quiet`
-
-### Verbose Mode
-
-To print more info, like, so much more info, use `-v` or `--verbose`
-
-## Input
-
-to define the input file(s) for a particular script, use `-i` or `--input`
-
-Note that for input paths with spaces, you'll need to either escape them (with `\`) or enclose the file path in single or double quotes. My recommended method is drag-and-drop the file from your file browser into the terminal and let it figure it out.
