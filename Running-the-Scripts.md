@@ -1,5 +1,25 @@
 This page gives an overview about running the scripts, generally.
 
+# Navigate to Scripts Directory
+
+This page assumes you are running the scripts directly from their directory, rather than adding the project to your PATH environment variable.
+
+The top-level directory of this repo contains various administrative files necessary for modern Python code, it does not contain any actual scripts, those are located in the `avmpi_scripts` subdirectory.
+
+If you followed the installation guide, you'll find this located at: `/home/your_username/code/avmpi_scripts/avmpi_scripts`
+
+So, to get to the scripts, open a terminal and type: `cd /home/your_username/code/avmpi_scripts/avmpi_scripts`
+
+# Invoking the Scripts
+
+We use uv to actually run the scripts, the general form is: `uv run script_name.py`
+
+# Global options for scripts
+
+## Help
+
+To get the overview of options for any script, use the `-h` or `--help` flag, e.g. `uv run excel2airtable.py -h`
+
 # Getting Updates and Bug Fixes
 
 This code repository uses `branches` in Git to manage updates and bug fixes.
@@ -30,25 +50,7 @@ The `dev` branch is where changes and bug fixes are pushed, so if we've worked t
 
 If you haven't already, please review the [Installation section of the README](https://github.com/brnco/avmpi_scripts/blob/dev/README.md#installation) to ensure you have the various python libraires installed.
 
-# Navigate to Scripts Directory
 
-This page assumes you are running the scripts directly from their directory, rather than adding the project to your PATH environment variable.
-
-The top-level directory of this repo contains various administrative files necessary for modern Python code, it does not contain any actual scripts, those are located in the `avmpi_scripts` subdirectory.
-
-If you followed the installation guide, you'll find this located at: `/home/your_username/code/avmpi_scripts/avmpi_scripts`
-
-So, to get to the scripts, open a terminal and type: `cd /home/your_username/code/avmpi_scripts/avmpi_scripts`
-
-# Invoking the Scripts
-
-We use uv to actually run the scripts, the general form is: `uv run script_name.py`
-
-# Global options for scripts
-
-## Help
-
-To get the overview of options for any script, use the `-h` or `--help` flag, e.g. `uv run excel2airtable.py -h`
 
 ## Logging
 
