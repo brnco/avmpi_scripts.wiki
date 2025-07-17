@@ -67,7 +67,3 @@ The `dev` branch has the most recent changes and updates. It should work, but it
 The `dev` branch is where changes and bug fixes are pushed, so if we've worked through a problem together and I've asked you to test it out, you'll need to switch to `dev` and pull the changes. To do so:
 
 `git checkout dev && git pull`
-
-# Installation
-
-If you haven't already, please review the [Installation section of the README](https://github.com/brnco/avmpi_scripts/blob/dev/README.md#installation) to ensure you have the various python libraires installed.
