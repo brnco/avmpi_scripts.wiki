@@ -38,33 +38,15 @@ The top-level directory of this repo contains various administrative files neces
 
 If you followed the installation guide, you'll find this located at: `/home/your_username/code/avmpi_scripts/avmpi_scripts`
 
-# The Virtual Environment
-
-This project has been separated from your machine's main Python environment, where conflicting package versioning can interrupt system services. In order to run these scripts, we must use the `venv` package.
-
-## Initialize the Virtual Environment
-
-Please check that you have initialized the virtual environment by checking for a `venv` folder in the top level directory of this repo. For more info, see the [installation guide](https://github.com/brnco/avmpi_scripts/blob/dev/README.md#installation).
-
-## Start the Virtual Environment
-
-from the top-level directory of this repo, on Mac:
-
-`source venv/bin/activate`
-
-or, from the scripts subdirectory, on Mac
-
-`source ../venv/bin/activate`
-
 # Invoking the Scripts
 
-To actually run these, we need to precede the script name with `python3`. This is just how I do things at the moment, but it also guarantees that the correct version of Python (from your `venv`) is what executes the script. And it means you don't have to set each script as executable in the file registry.
+We use uv to actually run the scripts, the general form is: `uv run script_name.py`
 
 # Global options for scripts
 
 ## Help
 
-To get the overview of options for any script, use the `-h` or `--help` flag, e.g. `python3 excel2airtable.py -h`
+To get the overview of options for any script, use the `-h` or `--help` flag, e.g. `uv run excel2airtable.py -h`
 
 ## Logging
 
