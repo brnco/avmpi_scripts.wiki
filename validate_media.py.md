@@ -1,5 +1,7 @@
 This page details how to run `validate_media.py`. This script checks supplied file paths against a MediaConch schema and sends the results to AVMPI's Airtable.
 
+Please note that this script only works with `.dv` and `.mkv` files
+
 # Quick Reference
 
 To validate a single file against a schema, use
